@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="student-bg">
+
+<div class="dashboard">
+    <h1>🎓 Student Dashboard</h1>
+
+    <div class="card">
+        <h2>Mark Attendance</h2>
+        <input type="text" id="studentName" placeholder="Your Name">
+        <input type="number" id="sessionId" placeholder="Session ID">
+        <button onclick="markAttendance()">Mark Attendance</button>
+        <p id="markResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>Check Attendance</h2>
+        <input type="text" id="checkName" placeholder="Your Name">
+        <button onclick="checkPercentage()">Check</button>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="percentageResult"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
